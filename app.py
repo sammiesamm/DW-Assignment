@@ -4,7 +4,7 @@ import plotly.express as px
 
 st.set_page_config(page_title="Steam Games Dashboard", layout="wide")
 st.title("🎮 Dashboard Phân tích Trò chơi điện tử Steam")
-st.markdown("Dữ liệu được trực quan hóa từ Data Warehouse (Kiến trúc Galaxy Schema)[cite: 4].")
+st.markdown("Dữ liệu được trực quan hóa từ Data Warehouse (Kiến trúc Galaxy Schema).")
 
 # Hàm đọc file CSV tĩnh
 @st.cache_data
